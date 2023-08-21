@@ -9,7 +9,7 @@ Prefer using Ubuntu's package manager (`sudo apt install <PACKAGE>`, `sudo dpkg 
 > Please contact me whenever you think you need software which is not in Ubuntu's official repository.
 > -- Elliott
 
-See also: [Per-user_installation](/BruntonLab_Wiki/Computer_Management/Per-user_installation).
+See also: [Per-user_installation](/Per-user_installation).
 
 
 ## User management
