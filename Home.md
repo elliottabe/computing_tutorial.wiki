@@ -9,7 +9,7 @@ Prefer using Ubuntu's package manager (`sudo apt install <PACKAGE>`, `sudo dpkg 
 > Please contact me whenever you think you need software which is not in Ubuntu's official repository.
 > -- Elliott
 
-See also: [Per-user_installation](/Per-user_installation).
+See also: [Per-user_installation](https://github.com/elliottabe/computing_tutorial/wiki/Per%E2%80%90user_installation).
 
 
 ## User management
@@ -46,6 +46,3 @@ Enter the new value, or press ENTER for the default
 Is the information correct? [Y/n]
 
 ```
-
-
-# [Useful Linux Commands](/BruntonLab_Wiki/Computer_Management/Useful_Linux_Commands)
