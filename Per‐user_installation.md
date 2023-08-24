@@ -19,7 +19,7 @@ Unfortunately, there is no single best solution at the moment for installing sci
 
 
 **[WARNING]**
-Do NOT run the commands mentioned below with `sudo`.  See [Software installation](/BruntonLab_Wiki/Computer_Management).
+Do NOT run the commands mentioned below with `sudo`.  See [Software installation](https://github.com/elliottabe/computing_tutorial/wiki#software-installation).
 
 ## Programming language agnostic package mangers
 
